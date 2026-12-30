@@ -1,0 +1,7 @@
+# personal games and anything built from them
+*.db
+*.db-*
+data/
+
+__pycache__/
+.venv/

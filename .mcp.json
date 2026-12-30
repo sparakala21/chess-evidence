@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "chess-evidence": {
+      "command": "uv",
+      "args": ["run", "-q", "server.py"]
+    }
+  }
+}

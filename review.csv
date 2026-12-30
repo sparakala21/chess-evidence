@@ -1,0 +1,31 @@
+#,my phrase,position before my move,color,move,their last move,I played,their reply,win% before,win% after,clock (s),opening
+1,,https://lichess.org/game/JXn4op5z/black#31,black,16,Bxa6,c5,a4,71,27,521,King's Gambit Declined: Queen's Knight Defense
+2,,https://lichess.org/game/XMYEaXHq/black#47,black,24,Nc5,Nxc5,Qxc5,92,45,416,Modern Defense: Two Knights Variation
+3,,https://lichess.org/game/p1Ljl5zd#16,white,9,Ba6,bxc4,bxc4,75,49,574,"Queen's Pawn Game: Accelerated London System, Steinitz Countergambit"
+4,,https://lichess.org/game/hTImdmXF#72,white,37,Be6,Bc6,Bc8,92,50,948,Sicilian Defense: Open
+5,,https://lichess.org/game/e36TH5Qz/black#31,black,16,e5,c5,dxc5,28,6,374,Queen's Gambit Declined: Marshall Defense
+6,,https://lichess.org/game/9N71A5by#20,white,11,Bh7,O-O,e6,38,15,530,Queen's Pawn Game: London System
+7,,https://lichess.org/game/HrUjdqU0/black#45,black,23,Re5,Nd6,Be3,52,29,505,Caro-Kann Defense
+8,,https://lichess.org/game/AjVRQMJu#14,white,8,exd4,cxd4,Bb4,58,29,927,Italian Game: Giuoco Piano
+9,,https://lichess.org/game/SeUMXOSo#52,white,27,e5,Ref3,Qxd4,98,22,530,Scandinavian Defense: Mieses-Kotroc Variation
+10,,https://lichess.org/game/wspCKNee/black#95,black,48,f4,Kc4,Kf5,92,50,339,"Ruy Lopez: Berlin Defense, Improved Steinitz Defense"
+11,,https://lichess.org/game/RiYdygpf/black#73,black,37,Rb7+,Ke6,Qg4+,86,4,402,"Caro-Kann Defense: Advance Variation, Botvinnik-Carls Defense"
+12,,https://lichess.org/game/SD2pqXb2#42,white,22,Nd3,Rb5,Rf6,34,11,399,Nimzo-Indian Defense: Classical Variation
+13,,https://lichess.org/game/YXaFDnyP#90,white,46,a5,Kd4,a4,39,15,330,Caro-Kann Defense: Exchange Variation
+14,,https://lichess.org/game/OxdQlHwl/black#19,black,10,a3,Bxc3,Bxc3,93,10,570,Danish Gambit Accepted
+15,,https://lichess.org/game/hTImdmXF#58,white,30,f5,f4,f6,73,45,967,Sicilian Defense: Open
+16,,https://lichess.org/game/EoxJjvKk/black#41,black,21,Rf3+,Kg8,e5,47,13,459,"Ruy Lopez: Berlin Defense, Beverwijk Variation"
+17,,https://lichess.org/game/AKrWFaxH#20,white,11,O-O,cxd5,Nxd4,49,25,522,Caro-Kann Defense: Exchange Variation
+18,,https://lichess.org/game/SeUMXOSo#34,white,18,Qg5,Rxh7,g6,58,25,757,Scandinavian Defense: Mieses-Kotroc Variation
+19,,https://lichess.org/game/4TS9QTrx#52,white,27,Rxc3,Ke1,Qc1+,88,51,418,Sicilian Defense: Accelerated Dragon
+20,,https://lichess.org/game/nJitPUDY/black#17,black,9,Bxg7,Bxg2,Kxg2,91,53,574,"Italian Game: Giuoco Pianissimo, Normal"
+21,,https://lichess.org/game/OxdQlHwl/black#59,black,30,Nc6,Rb7,a5,97,12,470,Danish Gambit Accepted
+22,,https://lichess.org/game/RiYdygpf/black#13,black,7,Be3,Nxe5,Bb5+,46,20,584,"Caro-Kann Defense: Advance Variation, Botvinnik-Carls Defense"
+23,,https://lichess.org/game/XMYEaXHq/black#73,black,37,Qe8+,Bf8,Qxe6+,50,2,338,Modern Defense: Two Knights Variation
+24,,https://lichess.org/game/vwrhMgB4#18,white,10,Nc6,Nf3,Bxg4,43,19,564,Indian Defense: Accelerated London System
+25,,https://lichess.org/game/ecBh45UC#12,white,7,Bg4,Ne5,Bxd1,50,11,574,Caro-Kann Defense: Two Knights Attack
+26,,https://lichess.org/game/3gBF1KMZ/black#35,black,18,Qe1,Nc7,Rxe7,46,6,483,Caro-Kann Defense: Main Line
+27,,https://lichess.org/game/YpU9qzzh/black#17,black,9,Nxd5,Nxd5,Bxd5,53,30,571,Blackmar-Diemer Gambit Accepted
+28,,https://lichess.org/game/rUncQo0y/black#49,black,25,Qf3,Qxf3+,Rxf3,83,22,436,Caro-Kann Defense
+29,,https://lichess.org/game/ysJh4ZZ6#40,white,21,Bxd3,Nxa8,Bxf1,73,23,517,Queen's Pawn Game
+30,,https://lichess.org/game/dCqEXAYs/black#33,black,17,fxg6,fxg5,gxh7+,40,6,558,Indian Defense: Wade-Tartakower Defense

@@ -98,3 +98,7 @@ uv run test_puzzles.py
 ```
 
 `test_rules.py` checks my own labels, so it needs my games. Run `lines.py` first.
+
+## License
+
+[MIT](LICENSE)
